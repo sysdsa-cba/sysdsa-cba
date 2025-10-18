@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sysdsa — Desarrollo & Ciencia de Datos</title>
+  <meta name="description" content="Tecnología real, construida con precisión artesanal: desarrollo, ciencia de datos y sistemas." />
+  <meta property="og:title" content="Sysdsa — Desarrollo & Ciencia de Datos" />
+  <meta property="og:description" content="Desarrollo, ciencia de datos y sistemas con precisión artesanal." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0f172a" />
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .glass { background: rgba(255,255,255,0.06); backdrop-filter: blur(6px); }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 bg-slate-950/80 backdrop-blur border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="font-semibold tracking-wide text-slate-100">Sysdsa</a>
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#proyectos" class="hover:text-white/90">Proyectos</a>
+        <a href="#stack" class="hover:text-white/90">Stack</a>
+        <a href="#contacto" class="hover:text-white/90">Contacto</a>
+      </nav>
+      <a href="#contacto" class="inline-flex items-center rounded-xl px-4 py-2 text-sm font-medium bg-white/10 hover:bg-white/15 border border-white/10">Hablemos</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(1200px_600px_at_50%_-20%,rgba(59,130,246,0.15),transparent)]"></div>
+    <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 relative">
+      <div class="max-w-3xl">
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+          Tecnología real, <span class="text-blue-400">con precisión artesanal</span>.
+        </h1>
+        <p class="mt-5 text-lg text-slate-300">
+          Desarrollo de sistemas, ciencia de datos y herramientas forenses.  
+          Django · PHP · Python · C++ · MySQL · Docker · Power BI
+        </p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a href="#proyectos" class="rounded-2xl px-6 py-3 bg-blue-500 hover:bg-blue-600 font-medium">Ver proyectos</a>
+          <a href="#contacto" class="rounded-2xl px-6 py-3 border border-white/10 hover:bg-white/5 font-medium">Contacto</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-2xl md:text-3xl font-bold mb-6">Proyectos destacados</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- Card -->
+      <article class="glass rounded-2xl border border-white/10 p-6">
+        <div class="text-sm text-blue-300 mb-2">Backend / DevOps</div>
+        <h3 class="text-xl font-semibold">Attendance System (PHP → Django)</h3>
+        <p class="mt-2 text-slate-300">
+          Sistema integral de asistencia, roles y API REST. Migración a Django con Docker y MySQL. Frontend con Bootstrap + DataTables.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-2 text-xs">
+          <span class="px-2 py-1 rounded bg-white/10 border border-white/10">Django</span>
+          <span class="px-2 py-1 rounded bg-white/10 border border-white/10">MySQL</span>
+          <span class="px-2 py-1 rounded bg-white/10 border border-white/10">Docker</span>
+          <span class="px-2 py-1 rounded bg-white/10 border border-white/10">Bootstrap</span>
+        </div>
+        <div class="mt-5">
+          <a href="https://github.com/TU-USUARIO" class="text-sm text-blue-400 hover:underline">Repositorio / Demo</a>
+        </div>
+      </article>
+
+      <article class="glass rounded-2xl border border-white/10 p-6">
+        <div class="text-sm text-blue-300 mb-2">PWA / Frontend</div>
+        <h3 class="text-xl font-semibold">Gym Planner PWA</h3>
+        <p class="mt-2 text-slate-300">
+          PWA con login, planes dinámicos y almacenamiento offline. Integración con endpoints PHP y métricas de uso.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-2 text-xs">
+          <span class="px-2 py-1 rounded bg-white/10 border border-white/10">PWA</span>
+          <span class="px-2 py-1 rounded bg-white/10 border border-white/10">Service Worker</span>
+          <span class="px-2 py-1 rounded bg-white/10 border border-white/10">Bootstrap</span>
+        </div>
+        <div class="mt-5">
+          <a href="https://github.com/TU-USUARIO" class="text-sm text-blue-400 hover:underline">Repositorio / Demo</a>
+        </div>
+      </article>
+
+      <article class="glass rounded-2xl border border-white/10 p-6">
+        <div class="text-sm text-blue-300 mb-2">Forense / Sistemas</div>
+        <h3 class="text-xl font-semibold">DiskLowLevelReader (C++)</h3>
+        <p class="mt-2 text-slate-300">
+          Lectura de discos físicos, GPT/MBR y exportación CSV con WinAPI/DeviceIoControl. Base para inspección y recuperación.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-2 text-xs">
+          <span class="px-2 py-1 rounded bg-white/10 border border-white/10">C++</span>
+          <span class="px-2 py-1 rounded bg-white/10 border border-white/10">WinAPI</span>
+          <span class="px-2 py-1 rounded bg-white/10 border border-white/10">Forense</span>
+        </div>
+        <div class="mt-5">
+          <a href="https://github.com/TU-USUARIO" class="text-sm text-blue-400 hover:underline">Repositorio / Demo</a>
+        </div>
+      </article>
+
+      <article class="glass rounded-2xl border border-white/10 p-6">
+        <div class="text-sm text-blue-300 mb-2">Data / ETL</div>
+        <h3 class="text-xl font-semibold">Backup & Dedup (Python)</h3>
+        <p class="mt-2 text-slate-300">
+          Hashing incremental, SQLite, progreso y logs para backups masivos con deduplicación inteligente.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-2 text-xs">
+          <span class="px-2 py-1 rounded bg-white/10 border border-white/10">Python</span>
+          <span class="px-2 py-1 rounded bg-white/10 border border-white/10">SQLite</span>
+          <span class="px-2 py-1 rounded bg-white/10 border border-white/10">CLI</span>
+        </div>
+        <div class="mt-5">
+          <a href="https://github.com/TU-USUARIO" class="text-sm text-blue-400 hover:underline">Repositorio / Demo</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section id="stack" class="max-w-6xl mx-auto px-4 pb-16">
+    <h2 class="text-2xl md:text-3xl font-bold mb-6">Stack</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div class="glass rounded-2xl border border-white/10 p-5">
+        <h4 class="font-semibold mb-2">Backend</h4>
+        <p class="text-slate-300 text-sm">Django, PHP modular, REST, Nginx</p>
+      </div>
+      <div class="glass rounded-2xl border border-white/10 p-5">
+        <h4 class="font-semibold mb-2">Datos</h4>
+        <p class="text-slate-300 text-sm">Python (pandas, matplotlib), Power BI</p>
+      </div>
+      <div class="glass rounded-2xl border border-white/10 p-5">
+        <h4 class="font-semibold mb-2">Infra</h4>
+        <p class="text-slate-300 text-sm">Docker, CI/CD (GitHub Actions)</p>
+      </div>
+      <div class="glass rounded-2xl border border-white/10 p-5">
+        <h4 class="font-semibold mb-2">Sistemas</h4>
+        <p class="text-slate-300 text-sm">C++ (WinAPI), redes/MikroTik</p>
+      </div>
+      <div class="glass rounded-2xl border border-white/10 p-5">
+        <h4 class="font-semibold mb-2">Frontend</h4>
+        <p class="text-slate-300 text-sm">Bootstrap, DataTables, PWA</p>
+      </div>
+      <div class="glass rounded-2xl border border-white/10 p-5">
+        <h4 class="font-semibold mb-2">Principios</h4>
+        <p class="text-slate-300 text-sm">Código limpio, modularidad, medición</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="max-w-6xl mx-auto px-4 pb-24">
+    <div class="glass rounded-2xl border border-white/10 p-6 md:p-8">
+      <h2 class="text-2xl md:text-3xl font-bold">Contacto</h2>
+      <p class="mt-2 text-slate-300">¿Proyecto o colaboración? Escribime:</p>
+      <div class="mt-4 grid sm:grid-cols-2 gap-4 text-sm">
+        <a href="mailto:contacto@tu-dominio.com" class="rounded-xl px-4 py-3 border border-white/10 hover:bg-white/5">contacto@tu-dominio.com</a>
+        <a href="https://www.linkedin.com/in/TU-LINK" class="rounded-xl px-4 py-3 border border-white/10 hover:bg-white/5">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-sm text-slate-400">
+      © <span id="y"></span> Sysdsa — Tecnología real, construida con precisión artesanal.
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
